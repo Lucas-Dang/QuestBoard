@@ -1,0 +1,6 @@
+rich
+pydantic>=2
+argon2-cffi
+pytest
+typer[all]
+pysqlcipher3
